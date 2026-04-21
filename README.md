@@ -139,11 +139,6 @@ python-dotenv>=1.0.0
 - [ ] Exportable PDF report
 - [ ] LinkedIn profile URL input
 
-***
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ***
 
